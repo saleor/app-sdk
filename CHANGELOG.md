@@ -1,5 +1,11 @@
 # @saleor/app-sdk
 
+## 1.19.1
+
+### Patch Changes
+
+- fb42368: Upgrade Next.js to v16.5.2.
+
 ## 1.19.0
 
 ### Minor Changes
